@@ -1,0 +1,173 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  font-weight: 500 !important;    
+  display: flex;
+  flex-direction: column;  
+  min-height: 100vh;
+ 
+}
+.container{
+    flex: 1;
+}
+
+.navbar{
+    height: 5rem;
+    background-color:gainsboro;
+}
+
+.fa-compass{
+    color: #f2424d;
+    font-size: 2rem;
+}
+
+.nav-link{
+    color: #222222 !important;
+}
+
+/* footer */
+footer{
+    margin-top: 100px;
+}
+
+.f-info-links a{
+    text-decoration: none;
+    color: #222222;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+    
+}
+.f-info-links{
+    width: 100%;
+}
+
+.f-info-socials{
+    width: 100%;
+    font-size: 1.2rem;
+}
+
+.f-info-socials i{
+    margin-right: 1rem;
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color:#ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+   
+}
+
+/* Cards */
+
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+    
+}
+
+.card-img-top{
+    border-radius: 1.5rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+
+.card-body{
+    padding: 0 !important;
+}
+
+.anchor{
+    text-decoration: none;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card img {
+  opacity: 1;
+}
+
+.card:hover img {
+  opacity: 0.7;
+} 
+
+
+.card-img-overlay:hover{
+    opacity: 1;
+    width: 10rem;
+    height: 2rem ;
+    background-color:#f3e2d1;
+    border-radius: 1.5rem !important;
+    margin-top: 2rem;
+    margin-left: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+
+}
+.card img :hover{
+    opacity: 0.2;
+    background-color: white;
+}
+
+/* new page  form-btn */
+
+
+/* add botton */
+.add-btn{
+    background-color: #f2424d !important;
+    border: 0 !important;
+}
+
+.mb-3 label{
+    font-weight: bold;
+}
+
+
+/* edit button */
+.edit-btn{
+    background-color: #f2424d !important;
+    border: 0 !important;
+}
+
+/* // show page */
+
+.show-img{
+    height: 40vh;
+   
+}
+
+/* show page btns */
+
+.btns{
+    display: flex;
+ 
+}
+
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* review card */
+
+/* Cards */
+
+.card{
+    /* border: none !important; */
+    margin-bottom: 2rem;
+    width: 18rems !important;
+    
+}
+
+.review{
+    display: flex;
+    align-items: center;
+
+}
